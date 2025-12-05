@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact – LuxElite Realty</title>
+    <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+    <!-- FULLSCREEN BACKGROUND HERO -->
+    <div class="hero-bg"></div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <img  src="images/logo.png" alt="logo" class="logo">
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="listings.html">Properties</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="sitemap.html">Site Map</a>
+        </nav>
+    </header>
+
+    <!-- CONTACT FORM BOX -->
+    <section class="form-wrapper">
+        <h1>Live the Lifestyle You Envision</h1>
+        <p class="subtitle">Tell us your preferences , we’ll uncover the home built for you.</p>
+
+        <form class="contact-form" action="mailto:agent@luxelite.com">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>First Name *</label>
+                    <input type="text" required name="first_name">
+                </div>
+
+                <div class="form-group">
+                    <label>Last Name *</label>
+                    <input type="text" required name="last_name">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" required name="email">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone *</label>
+                    <input type="text" required name="phone">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Type of Property *</label>
+                <select name="property_type" required>
+                    <option value="">Select...</option>
+                    <option>House</option>
+                    <option>Condominium</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Bedrooms *</label>
+                    <select name="bedrooms" required>
+                        <option value="">Select...</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5+</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Bathrooms *</label>
+                    <select name="bathrooms" required>
+                        <option value="">Select...</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4+</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Price Range *</label>
+                <select name="price_range" required>
+                    <option value="">Select...</option>
+                    <option>$200,000 – $400,000</option>
+                    <option>$400,000 – $700,000</option>
+                    <option>$700,000 – $1,000,000</option>
+                    <option>$1,000,000+</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Additional Comments</label>
+                <textarea rows="5" name="comments"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit Request</button>
+
+        </form>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h3>LuxElite Realty Group</h3>
+                <p>Your trusted partner in finding luxurious homes and prime investments.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="properties.html">Available Listings</a></li>
+                    <li><a href="contact.html">Contact Form</a></li>
+                    <li><a href="sitemap.html">Sitemap & Credits</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: <a href="mailto:agent@luxelite.com">"agent@luxelite.com"</a></p>
+                
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 LuxElite Realty Group — All Rights Reserved</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
